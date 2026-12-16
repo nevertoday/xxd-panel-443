@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 443｜Silhouette Disc: keeps the photograph and cuts its subject into a monochrome high-contrast silhouette, tilted over a hard-edged flat disc on warm white, with photomontage, hairlines, diagonal hatching, and diagonals, verticals and concentric arcs meeting on the subject. Black and the photo's single most saturated hue are the only colours, the accent kept small. A vertical title on the left names a specific object or place, its last stroke becoming a colour bar that bleeds off the top and bottom; upper-right words alternate black and the accent, with engineering-drawing micro-captions, any language, simplified Chinese when used, and more empty space than content. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-443 or asks for a monochrome silhouette on a flat disc or Swiss collage from a photo.",
+  "short_description": "剪影圆盘：把照片主体剪成单色高反差剪影，斜叠在暖白底的硬边圆盘上",
+  "zh-CN": {
+    "name": "剪影圆盘",
+    "tagline": "把照片主体剪成单色高反差剪影，斜叠在暖白底的硬边圆盘上。",
+    "look": "上半留着原照片，主体的身份、颜色、光影和真实质感都在。下半是暖白底上的瑞士构成主义拼贴：主体被剪成单色高反差剪影，斜斜压在一块硬边平涂的圆盘上，摄影蒙太奇、发丝线和斜向排线，连同斜线、竖线、同心圆弧一起交到主体。颜色只留黑和照片里最饱和的那种颜色，它只占小块，高调、高纯、对比强，明快而克制；左缘竖排全幅最大的标题，取照片里的具体物件或地点，末笔拉成色条从上、下边出血，其余各边留出清楚匀齐的页边。剪影落在右下，右上短句逐词在黑与点缀色之间交替，并附像工程图纸一样的序号和图注微字，不写感想，文字不限语种，用到中文时用简体；图文散在下半、彼此隔开，空白明显多于图文，空白处不加任何装饰。",
+    "traits": [
+      "单色高反差剪影",
+      "硬边平涂圆盘",
+      "发丝线与斜线排线",
+      "暖白底与单一饱和色",
+      "左缘竖题与出血色条",
+      "图纸式序号图注"
+    ],
+    "good": [
+      "轮廓清楚、能剪成一块剪影的单个主体：一只狗、一把椅子、一朵花、一辆电车",
+      "画面里有一种特别饱和的颜色，可做圆盘和色条的唯一颜色",
+      "能用一件具体物件或一个地点当竖排标题的照片：一杯果汁、一艘纸船、一片沙丘"
+    ],
+    "poor": [
+      "人群、满架杂物或招牌密布的街道，剪影会糊成一团",
+      "要保住全部色彩和细节，或画成彩色插画的需求",
+      "想在空白处加装饰、写感想，或再加第二种彩色的需求"
+    ]
+  },
+  "en": {
+    "name": "Silhouette Disc",
+    "tagline": "Cuts the subject into a monochrome high-contrast silhouette, tilted over a flat disc on warm white.",
+    "look": "The upper half keeps the photograph: the subject's identity, colour, light and real texture stay. The lower half is a Swiss constructivist collage on a warm white ground: the subject is cut into a monochrome high-contrast silhouette, tilted over a hard-edged flat disc, with photomontage, hairlines and diagonal hatching, while diagonals, verticals and concentric arcs meet on the subject. Only black and the photo's most saturated hue remain, that hue covering a small area, high-key, high-chroma and strongly contrasted, crisp and restrained; along the left edge the largest element is a vertical title taken from a specific object or place in the photo, its last stroke stretching into a colour bar that bleeds off the top and bottom, every other edge keeping a clear even margin. The silhouette sits at the lower right, and a short block at the upper right alternates black and the accent word by word, with micro-captions of ordinal data lettered like an engineering drawing, no musings, any language, and simplified characters when Chinese is used; text and image are scattered across the lower half and kept apart, with clearly more empty space than content, nothing decorative in the empty areas, like a mid-century modernist editorial page.",
+    "traits": [
+      "Monochrome high-contrast silhouette",
+      "Hard-edged flat disc",
+      "Hairlines and diagonal hatching",
+      "Warm white and one saturated hue",
+      "Vertical title and bleeding bar",
+      "Engineering-drawing micro-captions"
+    ],
+    "good": [
+      "A single subject with a clear outline that can be cut as one silhouette: a dog, a chair, a flower, a tram",
+      "A photo with one strongly saturated hue that can be the only colour of the disc and the bar",
+      "A photo that can be titled by a specific object or place: a glass of juice, a paper boat, dunes"
+    ],
+    "poor": [
+      "Crowds, cluttered shelves or streets full of signs, which collapse into one muddy silhouette",
+      "Requests to keep every colour and detail, or to draw a coloured illustration",
+      "Requests to decorate the empty space, write musings, or add a second chromatic colour"
+    ]
+  },
+  "ja": {
+    "name": "円盤のシルエット",
+    "tagline": "写真の主体を単色のシルエットに切り、暖かな白地の硬い円盤へ斜めに重ねます。",
+    "look": "上半分は元の写真のままで、主体の身元、色、光、質感が残ります。下半分は暖かい白地のスイス構成主義のコラージュになり、主体は単色でコントラストの強いシルエットに切り抜かれ、縁の硬い平塗りの円盤の上に斜めに重なります。フォトモンタージュ、ヘアライン、斜めのハッチングを使い、斜線と垂直線と同心の弧が主体に集まり、色は黒と写真で最も鮮やかな色だけで、その色は小さい面積に留まり、明るく鮮やかで対比が強く、明快に抑えられます。左縁には写真の具体的な物か場所から取った縦の題が最も大きく走り、最後の画が色帯になって上下の端から切れ、ほかの辺は揃った余白を残し、シルエットは右下に置き、右上の短い句は語ごとに黒と差し色が交代し、図面のような番号とデータの極小文字が付き、感想は書かず、言語は自由で、中国語を使うときは簡体字で、図と文字は下半分に散らばって互いに離れ、余白が内容より明らかに多く、余白に飾りは足しません。",
+    "traits": [
+      "単色の高コントラストな影",
+      "縁の硬い平塗りの円盤",
+      "ヘアラインと斜めハッチング",
+      "暖かな白地と一つの鮮やかな色",
+      "左の縦題と出血する色帯",
+      "図面のような極小文字"
+    ],
+    "good": [
+      "輪郭がはっきりしていて一枚のシルエットに切れる単体：犬、椅子、花、路面電車",
+      "特に鮮やかな一色があり、円盤と色帯の色に使える写真",
+      "具体的な物や場所を縦の題にできる写真：ジュースの杯、紙の舟、砂丘"
+    ],
+    "poor": [
+      "群衆、雑然とした棚、看板の多い通り（シルエットが一塊に溶けます）",
+      "色と細部を全部残したい、または彩色イラストにしたい場合",
+      "余白に飾りを足したい、感想を書きたい、二色目の彩りを足したい場合"
+    ]
+  },
+  "ko": {
+    "name": "원반 실루엣",
+    "tagline": "사진의 주체를 단색 실루엣으로 잘라 따뜻한 흰 바탕의 단단한 원반 위에 비스듬히 겹칩니다.",
+    "look": "위쪽은 원래 사진 그대로라서 주체의 정체와 색, 빛, 질감이 남습니다. 아래쪽은 따뜻한 흰 바탕 위의 스위스 구성주의 콜라주이며, 주체는 단색의 강한 대비 실루엣으로 잘려 모서리가 단단한 평평한 원반 위에 비스듬히 겹치고, 포토몽타주와 헤어라인, 사선 해칭, 그리고 사선과 수직선과 동심의 호가 주체에서 만납니다. 색은 검정과 사진에서 채도가 가장 높은 색뿐이고 그 색은 작은 면만 차지해 밝고 선명하며 대비가 강하고 또렷하게 절제되며, 왼쪽 가장자리에는 사진 속 구체적인 사물이나 장소에서 가져온 세로 제목이 가장 크게 서고 마지막 획이 색 띠가 되어 위와 아래로 잘려 나가며 나머지 가장자리는 고르고 분명한 여백을 남깁니다. 실루엣은 오른쪽 아래에 두고 오른쪽 위의 짧은 구는 단어마다 검정과 강조색을 번갈아 쓰며 공학 도면 같은 번호와 데이터의 작은 주석을 달고, 감상은 쓰지 않으며 언어는 가리지 않되 중국어를 쓸 때는 간체이고, 그림과 글은 아래쪽에 흩어져 서로 떨어져 있으며 빈칸이 내용보다 뚜렷이 많고 빈칸에는 장식을 더하지 않습니다.",
+    "traits": [
+      "단색 고대비 실루엣",
+      "모서리가 단단한 평평한 원반",
+      "헤어라인과 사선 해칭",
+      "따뜻한 흰 바탕과 가장 선명한 색",
+      "왼쪽 세로 제목과 잘리는 색 띠",
+      "도면식 작은 주석"
+    ],
+    "good": [
+      "윤곽이 분명해 하나의 실루엣으로 잘리는 단일 주체: 개, 의자, 꽃, 전차",
+      "유난히 채도가 높은 색이 있어 원반과 색 띠의 색으로 쓸 수 있는 사진",
+      "구체적인 사물이나 장소로 세로 제목을 달 수 있는 사진: 주스 잔, 종이배, 모래언덕"
+    ],
+    "poor": [
+      "군중, 어수선한 선반, 간판이 빼곡한 거리(실루엣이 한 덩어리로 뭉개집니다)",
+      "색과 세부를 전부 남기거나 컬러 일러스트로 그리고 싶은 경우",
+      "빈칸에 장식을 더하거나, 감상을 쓰거나, 두 번째 채색을 더하고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "قرص الظل",
+    "tagline": "يقصّ عنصر الصورة ظلًا أحادي اللون، ويميله فوق قرص صلب على أرضية بيضاء دافئة.",
+    "look": "يبقى النصف العلوي الصورة كما هي، بهوية العنصر ولونه وضوئه وملمسه الحقيقي. يصير النصف السفلي ملصقًا بنائيًا سويسريًا على أرضية بيضاء دافئة: يُقصّ العنصر ظلًا أحادي اللون عالي التباين، مائلًا فوق قرص مسطّح ذي حافة حادة، مع مونتاج فوتوغرافي وخطوط شعر وتظليل مائل، وتلتقي عنده الخطوط المائلة والعمودية والأقواس متحدة المركز. يقتصر اللون على الأسود وعلى أشد درجة تشبعًا في الصورة، في مساحة صغيرة، بمفتاح عالٍ وصفاء عالٍ وتباين قوي، واضحًا ومضبوطًا؛ ويجري على الحافة اليسرى أكبر عنصر، عنوان عمودي مأخوذ من شيء أو مكان محدد في الصورة، وتمتد ضربته الأخيرة شريط لون يخرج من الحافتين العليا والسفلى، مع هوامش واضحة متساوية في بقية الحواف. يستقر الظل نحو اليمين أسفل، وتتبادل عبارة قصيرة في اليمين أعلى الأسود ولون الإبراز كلمةً بكلمة، مع تعليقات دقيقة بأرقام وبيانات كرسم هندسي، بلا خواطر، وبأي لغة، وبالصينية المبسطة إن استُخدمت الصينية؛ وتتفرق الصورة والنص في النصف السفلي بعيدًا عن بعضهما، والفراغ أوضح من المحتوى، ولا يُضاف أي زخرف إلى الفراغ، في هيئة صفحة تحريرية حداثية من منتصف القرن.",
+    "traits": [
+      "ظل أحادي عالي التباين",
+      "قرص مسطّح بحافة حادة",
+      "خطوط شعر وتظليل مائل",
+      "أرضية بيضاء دافئة وأشد درجة تشبعًا",
+      "عنوان عمودي وشريط خارج الحافة",
+      "تعليقات دقيقة كرسم هندسي"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط يمكن قصه ظلًا: كلب، كرسي، زهرة، ترام",
+      "صورة فيها درجة شديدة التشبع تصلح لون القرص والشريط",
+      "صورة يُعنون بشيء أو مكان محدد فيها: كأس عصير، قارب ورقي، كثبان"
+    ],
+    "poor": [
+      "الزحام، والرفوف المزدحمة، والشوارع المليئة باللافتات، إذ يذوب الظل في كتلة واحدة",
+      "طلب الإبقاء على كل الألوان والتفاصيل، أو الرسم توضيحًا ملونًا",
+      "طلب تزيين الفراغ، أو كتابة خواطر، أو إضافة درجة لون ثانية"
+    ]
+  }
+}
